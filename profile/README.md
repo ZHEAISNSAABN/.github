@@ -20,10 +20,10 @@ ZhEaIsNsAaBn is the home of Hassan Mohamed Ragai's .NET work — reusable librar
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **MarketPulse** | Real-time market-data platform. One goal: reduce the time from receiving a change to the client receiving the data. O(1) candle engine, weighted sharding, Redis Pub/Sub, SignalR. | C#, .NET, Redis, PostgreSQL, SignalR |
+| **MarketPulse** *(private, in development)* | Real-time market-data platform. One goal: reduce the time from receiving a change to the client receiving the data. O(1) candle engine, weighted sharding, Redis Pub/Sub, SignalR. | C#, .NET, Redis, PostgreSQL, SignalR |
 | **ZhEaIsNsAaBn.Essentials** | Building blocks for any .NET app — result types, API responses, exception handling, Serilog logging, OpenAPI basics. | C#, .NET, NuGet |
-| **ZhEaIsNsAaBn.Sql** | Neutral data layer — ADO.NET query model with SQL Server and PostgreSQL dialects, plus DataQuery: JSON queries with catalog, joins, and validation. | C#, ADO.NET, EF Core, SQL Server, PostgreSQL |
-| **ZhEaIsNsAaBn.UiKit** | Shared brand kit — Sunset ribbon, palette, and themes, so every site and report looks like one product. | CSS, Cloudflare Pages |
+| **ZhEaIsNsAaBn.Sql** *(private, in development)* | Neutral data layer — ADO.NET query model with SQL Server and PostgreSQL dialects, plus DataQuery: JSON queries with catalog, joins, and validation. | C#, ADO.NET, EF Core, SQL Server, PostgreSQL |
+| **ZhEaIsNsAaBn.UiKit** *(private, in development)* | Shared brand kit — Sunset ribbon, palette, and themes, so every site and report looks like one product. | CSS, Cloudflare Pages |
 | **BuildReports & Documentations** | Every build, test run, and API doc, published and versioned — Dev, UAT, Prod. | GitHub Actions, Cloudflare Workers, DocFX |
 
 Essentials is public, and [ZhEaIsNsAaBn.LayerResponse 0.9.0](https://www.nuget.org/packages/ZhEaIsNsAaBn.LayerResponse) is live on NuGet — a result pattern with coded, localizable errors and zero dependencies. Package docs live at [hassanragai.dev/Documentations](https://hassanragai.dev/Documentations/), build reports at [hassanragai.dev/BuildReports](https://hassanragai.dev/BuildReports/).
