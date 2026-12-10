@@ -26,7 +26,15 @@ ZhEaIsNsAaBn is the home of Hassan Mohamed Ragai's .NET work — reusable librar
 | **ZhEaIsNsAaBn.UiKit** | Shared brand kit — Sunset ribbon, palette, and themes, so every site and report looks like one product. | CSS, Cloudflare Pages |
 | **BuildReports & Documentations** | Every build, test run, and API doc, published and versioned — Dev, UAT, Prod. | GitHub Actions, Cloudflare Workers, DocFX |
 
-Selected repositories are private while in active development. Public releases will ship as NuGet packages, starting with LayerResponse 0.9.0, with docs at [hassanragai.dev/Documentations](https://hassanragai.dev/Documentations/) and build reports at [hassanragai.dev/BuildReports](https://hassanragai.dev/BuildReports/).
+Essentials is public, and [ZhEaIsNsAaBn.LayerResponse 0.9.0](https://www.nuget.org/packages/ZhEaIsNsAaBn.LayerResponse) is live on NuGet — a result pattern with coded, localizable errors and zero dependencies. Package docs live at [hassanragai.dev/Documentations](https://hassanragai.dev/Documentations/), build reports at [hassanragai.dev/BuildReports](https://hassanragai.dev/BuildReports/).
+
+## History
+
+The library line did not start in 2026. Its earlier generations are public, archived as-is with original 2020–2021 commit history:
+
+- **2020** — [Exceptions](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.Exceptions/tree/history/azure-devops) (`Try`/`Return<T>`, the result wrapper LayerResponse descends from), [AutoMap](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.AutoMap), [Cache](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.Cache), [EFChangeNotification](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.EFChangeNotification)
+- **2021** — [Extensions](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.Extensions/tree/history/azure-devops-2021), the umbrella generation that unified them
+- **2026** — Libraries.V1 matured the design; Essentials re-cuts its web core, starting with LayerResponse 0.9.0 on NuGet
 
 ## How we work
 
